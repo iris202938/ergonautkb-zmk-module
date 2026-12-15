@@ -957,7 +957,7 @@ combos {
     };
     combo_macro_unzip {  // 解凍
         bindings = <&macro_unzip>;
-        key-positions = <16 28>; // F,Vのキー位置に書き換えてください
+        key-positions = <28 31>; // V,Mのキー位置に書き換えてください
         layers = <ADJL ADJW>;
         timeout-ms = <80>;
     };
@@ -6269,6 +6269,11 @@ combos {
         #binding-cells = <0>;
         bindings = <&to QWE &out OUT_BLE &bt BT_SEL 0 &to NIC>;
     };
+    bt1_lLIN: bt1_lLIN { // Bluetoothプロファイル1を選択し、レイヤーLINを有効化
+        compatible = "zmk,behavior-macro";
+        #binding-cells = <0>;
+        bindings = <&to QWE &out OUT_BLE &bt BT_SEL 1 &to LIN>;
+    };
     bt1_lNIC: bt1_lNIC { // Bluetoothプロファイル1を選択し、レイヤーNICを有効化
         compatible = "zmk,behavior-macro";
         #binding-cells = <0>;
@@ -6841,6 +6846,7 @@ combos {
         tap-ms = <30>;
         bindings
             = <&macro_tap &kp K_APP>
+            , <&macro_wait_time 80>
             , <&macro_tap &kp LALT>
             , <&macro_wait_time 80>
             , <&macro_tap &kp T>
@@ -7551,7 +7557,7 @@ behaviors {
         // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
             &mt LSHFT LS(TAB) &kp F11       &kp F12         &kp C_MUTE      &kp C_VOL_DN    &kp C_VOL_UP    &kp CAPS        &kp PSCRN      	&kp SLCK        &kp PAUSE_BREAK &kp LS(UP)      &mt_s RSHFT INS
             &mt LCTRL LANG5 &out OUT_BLE    &usb_lLIN       &bt3_lCAD       &kp LS(RIGHT)   &kp G           &kp INT5        &file_r         &pr_pg          &nx_pg          &file_f    		&kp RCTRL
-            &kp LALT        &bt0_lQWE       &bt1_lNICL      &bt2_lNICL      &kp K_APP       &kp LS(LEFT)    &kp LS(DOWN) &kp LS(LG(LEFT)) &kp LS(LA(LEFT)) &kp LS(LA(RIGHT)) &mt_S_G_RIGHT LGUI 0 &trans
+            &kp LALT        &bt0_lQWE       &bt1_lLIN       &bt2_lLIN       &kp K_APP       &kp LS(LEFT)    &kp LS(DOWN) &kp LS(LG(LEFT)) &kp LS(LA(LEFT)) &kp LS(LA(RIGHT)) &mt_S_G_RIGHT LGUI 0 &trans
                                                             &to QWE         &sk_alt         &trans          &trans          &sk_gui	        &to CAD
             >;
         };
@@ -7561,7 +7567,7 @@ behaviors {
         // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
             &mt LSHFT LS(TAB) &kp F11       &kp F12         &kp C_MUTE      &kp C_VOL_DN    &kp C_VOL_UP    &kp CAPS        &kp PSCRN       &kp SLCK        &kp PAUSE_BREAK &kp LS(UP)      &mt_s RSHFT INS
             &mt LCTRL LANG5 &out OUT_BLE    &usb_lLIN       &bt3_lCAD       &kp LS(RIGHT)   &kp G           &kp INT5        &file_r         &pr_pg          &nx_pg          &file_f         &kp RCTRL
-            &kp LGUI        &bt0_lQWE       &bt1_lNICL      &bt2_lNICL      &kp K_APP       &kp LS(LEFT)    &kp LS(DOWN)    &kp LS(HOME)   &kp LS(LC(LEFT)) &kp LS(LC(RIGHT)) &mt_S_END LALT 0 &trans
+            &kp LGUI        &bt0_lQWE       &bt1_lLIN       &bt2_lLIN       &kp K_APP       &kp LS(LEFT)    &kp LS(DOWN)    &kp LS(HOME)   &kp LS(LC(LEFT)) &kp LS(LC(RIGHT)) &mt_S_END LALT 0 &trans
                                                             &to QWE         &sk_gui         &trans          &trans          &sk_alt	        &to CAD
             >;
         };
@@ -7571,7 +7577,7 @@ behaviors {
         // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
             &mt LSHFT LS(TAB) &kp F11       &kp F12         &kp C_MUTE      &kp C_VOL_DN    &kp C_VOL_UP    &kp CAPS        &kp PSCRN       &kp SLCK        &kp PAUSE_BREAK &kp LS(UP)      &mt_s RSHFT INS
             &mt_s LCTRL LANG5 &out OUT_BLE  &usb_lLIN       &bt3_lCAD       &kp LS(RIGHT)   &kp G           &kp INT5        &file_r         &pr_pg          &nx_pg          &file_f         &kp RCTRL
-            &kp LGUI        &bt0_lQWE       &bt1_lNICL      &bt2_lNICL      &kp K_APP       &kp LS(LEFT)    &kp LS(DOWN)    &kp LS(HOME)   &kp LS(LC(LEFT)) &kp LS(LC(RIGHT)) &mt_S_END LALT 0 &trans
+            &kp LGUI        &bt0_lQWE       &bt1_lLIN       &bt2_lLIN       &kp K_APP       &kp LS(LEFT)    &kp LS(DOWN)    &kp LS(HOME)   &kp LS(LC(LEFT)) &kp LS(LC(RIGHT)) &mt_S_END LALT 0 &trans
                                                             &to QWE         &sk_gui         &trans          &trans          &sk_alt	        &to CAD
             >;
         };
