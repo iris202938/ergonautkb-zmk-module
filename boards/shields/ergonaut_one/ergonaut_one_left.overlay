@@ -1403,7 +1403,7 @@
 		};
 		l_layer_7 {
 			layers = <WIN>; // レイヤー7がアクティブな場合
-			input-processors = <&zip_keybind_keys_directionL>; // zip_keybind_keys_directionL を使用
+			input-processors = <&zip_keybind_keys_directionM>; // zip_keybind_keys_directionM を使用
 			process-next;
 		};
 		l_layer_7-prevent {
@@ -1418,7 +1418,7 @@
 		};
 		l_layer_5 {
 			layers = <NICL>; // レイヤー5がアクティブな場合
-			input-processors = <&zip_keybind_keys_directionL>; // zip_keybind_keys_directionL を使用
+			input-processors = <&zip_keybind_keys_directionM>; // zip_keybind_keys_directionM を使用
 			process-next;
 		};
 		l_layer_5-prevent {
@@ -1427,7 +1427,7 @@
 		};
 		l_layer_4 {
 			layers = <NGNL>; // レイヤー4がアクティブな場合
-			input-processors = <&zip_keybind_keys_directionL>; // zip_keybind_keys_directionL を使用
+			input-processors = <&zip_keybind_keys_directionM>; // zip_keybind_keys_directionM を使用
 			process-next;
 		};
 		l_layer_4-prevent {
@@ -1446,7 +1446,7 @@
 		};
 		l_layer_2 {
 			layers = <NIC>; // レイヤー2がアクティブな場合
-			input-processors = <&zip_keybind_keys_directionL>; // zip_keybind_keys_directionL を使用
+			input-processors = <&zip_keybind_keys_directionM>; // zip_keybind_keys_directionM を使用
 			process-next;
 		};
 		l_layer_2-prevent {
@@ -1455,7 +1455,7 @@
 		};
 		l_layer_1 {
 			layers = <NGN>; // レイヤー1がアクティブな場合
-			input-processors = <&zip_keybind_keys_directionL>; // zip_keybind_keys_directionL を使用
+			input-processors = <&zip_keybind_keys_directionM>; // zip_keybind_keys_directionM を使用
 			process-next;
 		};
 		l_layer_1-prevent {
