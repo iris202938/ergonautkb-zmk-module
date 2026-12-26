@@ -1674,10 +1674,11 @@
 &zip_temp_layer {
 	excluded-positions = <
 		22 // RCTRL
-		28 // MB1
+		26 // MB1
+		28 // MB2
 		30 // MB1
-		32 // MB2
-		33 // MB3
+		32 // MB3
+		33 // MB2
 		34 // &mt_s LALT SLASH
 		37 // LCTRL SPACE
 		40 // RSHFT
