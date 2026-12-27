@@ -10,6 +10,8 @@ manifest:
       url-base: https://github.com/zettaface
     - name: eswai
       url-base: https://github.com/eswai
+    - name: kot149
+      url-base: https://github.com/kot149
 
   projects:
     - name: zmk
@@ -28,6 +30,9 @@ manifest:
     - name: zmk-naginata
       remote: eswai
       revision: main
+    - name: zmk-layout-shift
+      remote: kot149
+      revision: v2
 
   self:
     path: config

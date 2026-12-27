@@ -6,6 +6,19 @@
 #include <behaviors/naginata.dtsi>
 #include <dt-bindings/zmk/pointing.h>
 // #include <behaviors/input_gestures_accel.dtsi>
+#include <layout_shift_kp_override.dtsi>
+
+&tog_ls {
+    layout-maps = <&layout_shift_map_us_to_jis>;
+};
+
+&tog_ls_on {
+    layout-maps = <&layout_shift_map_us_to_jis>;
+};
+
+&tog_ls_off {
+    layout-maps = <&layout_shift_map_us_to_jis>;
+};
 
 #define QWE 0
 #define NGN 1
@@ -7557,7 +7570,7 @@ behaviors {
         // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
             &mt LSHFT LS(TAB) &kp F11       &kp F12         &kp C_MUTE      &kp C_VOL_DN    &kp C_VOL_UP    &kp CAPS        &kp PSCRN      	&kp SLCK        &kp PAUSE_BREAK &kp LS(UP)      &mt_s RSHFT INS
             &mt LCTRL LANG5 &out OUT_BLE    &usb_lLIN       &bt3_lCAD       &kp LS(RIGHT)   &kp G           &kp INT5        &file_r         &pr_pg          &nx_pg          &file_f    		&kp RCTRL
-            &kp LALT        &bt0_lQWE       &bt1_lLIN       &bt2_lLIN       &kp K_APP       &kp LS(LEFT)    &kp LS(DOWN) &kp LS(LG(LEFT)) &kp LS(LA(LEFT)) &kp LS(LA(RIGHT)) &mt_S_G_RIGHT LGUI 0 &trans
+            &kp LALT        &bt0_lQWE       &bt1_lNICL      &bt2_lNICL      &kp K_APP       &kp LS(LEFT)    &kp LS(DOWN) &kp LS(LG(LEFT)) &kp LS(LA(LEFT)) &kp LS(LA(RIGHT)) &mt_S_G_RIGHT LGUI 0 &trans
                                                             &to QWE         &sk_alt         &trans          &trans          &sk_gui	        &to CAD
             >;
         };
@@ -7567,7 +7580,7 @@ behaviors {
         // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
             &mt LSHFT LS(TAB) &kp F11       &kp F12         &kp C_MUTE      &kp C_VOL_DN    &kp C_VOL_UP    &kp CAPS        &kp PSCRN       &kp SLCK        &kp PAUSE_BREAK &kp LS(UP)      &mt_s RSHFT INS
             &mt LCTRL LANG5 &out OUT_BLE    &usb_lLIN       &bt3_lCAD       &kp LS(RIGHT)   &kp G           &kp INT5        &file_r         &pr_pg          &nx_pg          &file_f         &kp RCTRL
-            &kp LGUI        &bt0_lQWE       &bt1_lLIN       &bt2_lLIN       &kp K_APP       &kp LS(LEFT)    &kp LS(DOWN)    &kp LS(HOME)   &kp LS(LC(LEFT)) &kp LS(LC(RIGHT)) &mt_S_END LALT 0 &trans
+            &kp LGUI        &bt0_lQWE       &bt1_lNICL      &bt2_lNICL      &kp K_APP       &kp LS(LEFT)    &kp LS(DOWN)    &kp LS(HOME)   &kp LS(LC(LEFT)) &kp LS(LC(RIGHT)) &mt_S_END LALT 0 &trans
                                                             &to QWE         &sk_gui         &trans          &trans          &sk_alt	        &to CAD
             >;
         };
@@ -7577,7 +7590,7 @@ behaviors {
         // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
             &mt LSHFT LS(TAB) &kp F11       &kp F12         &kp C_MUTE      &kp C_VOL_DN    &kp C_VOL_UP    &kp CAPS        &kp PSCRN       &kp SLCK        &kp PAUSE_BREAK &kp LS(UP)      &mt_s RSHFT INS
             &mt_s LCTRL LANG5 &out OUT_BLE  &usb_lLIN       &bt3_lCAD       &kp LS(RIGHT)   &kp G           &kp INT5        &file_r         &pr_pg          &nx_pg          &file_f         &kp RCTRL
-            &kp LGUI        &bt0_lQWE       &bt1_lLIN       &bt2_lLIN       &kp K_APP       &kp LS(LEFT)    &kp LS(DOWN)    &kp LS(HOME)   &kp LS(LC(LEFT)) &kp LS(LC(RIGHT)) &mt_S_END LALT 0 &trans
+            &kp LGUI        &bt0_lQWE       &bt1_lNICL      &bt2_lNICL      &kp K_APP       &kp LS(LEFT)    &kp LS(DOWN)    &kp LS(HOME)   &kp LS(LC(LEFT)) &kp LS(LC(RIGHT)) &mt_S_END LALT 0 &trans
                                                             &to QWE         &sk_gui         &trans          &trans          &sk_alt	        &to CAD
             >;
         };
@@ -7657,7 +7670,7 @@ behaviors {
         // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
             &trans          &trans          &trans          &trans          &trans          &trans          &trans         	&trans          &trans         	&trans          &trans          &trans
             &trans          &trans          &trans          &trans          &trans          &trans          &trans         	&trans          &trans         	&trans          &kp RCTRL       &trans
-            &trans          &trans          &trans          &trans          &mkp MB1        &trans          &mkp MB1        &trans          &mkp MB3        &mkp MB2        &mt_s LALT SLASH &trans
+            &trans          &trans          &mkp MB1        &trans          &mkp MB2        &trans          &mkp MB1        &trans          &mkp MB3        &mkp MB2        &mt_s LALT SLASH &trans
                                                             &trans          &mt LCTRL SPACE &trans          &trans	        &kp RSHFT       &trans
             >;
         };                
@@ -7667,7 +7680,7 @@ behaviors {
         // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
             &soft_off       &clear_mods     &bt BT_DISC 1   &bt BT_DISC 2   &bt BT_DISC 3   &bt BT_CLR_ALL  &bt BT_CLR_ALL  &m_hi_con       &bt BT_DISC 5   &bt BT_DISC 6   &bt BT_DISC 7   &soft_off
             &kp LC(LG(H))   &kp LC(LG(T))   &kp LC(LG(C))   &kp LC(LG(P))   &kp LC(LG(G))   &trans          &trans          &kp LC(LG(E))   &kp LC(LG(A))   &kp LC(LG(L))   &kp LC(LG(X))   &kp LC(LG(W))
-            &sys_reset      &bt BT_SEL 0    &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_SEL 3    &bootloader     &bootloader     &bt4_lLIN    	&bt BT_SEL 5    &bt BT_SEL 6    &bt BT_SEL 7    &sys_reset
+            &sys_reset      &bt BT_SEL 0    &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_SEL 3    &bootloader     &bootloader     &bt4_lLIN    	&kp TILDE       &kp TILDE2      &tog_ls         &sys_reset
                                                             &trans          &kp LS(LG(F23)) &bt BT_CLR      &bt BT_CLR      &kp LA(LG(G))   &trans
             >;
         };

@@ -1383,32 +1383,29 @@
 							 , <&zip_xy_scaler 16 100> // スケーリング（16/100）
 							 , <&zip_xy_to_scroll_mapper>; // スクロールイベントにマッピング
 		};
-		l_mouse_speed_half_w {
+		l_mouse_speed_quarter_w {
 			layers = <LWRW>; // レイヤー10がアクティブな場合
 			input-processors = <&zip_xy_transform (0)> // 変換なし (Y軸反転を無効化)
-							 , <&zip_xy_scaler 30 100>; // 速度を30/100に設定 (乗数30, 除数100)
+							 , <&zip_xy_scaler 25 100>; // デフォルトの1/4の速度
 							//  , <&zip_temp_layer AML 100000>;
 		};
-		l_mouse_speed_half_l {
+		l_mouse_speed_quarter_l {
 			layers = <LWRL>; // レイヤー9がアクティブな場合
 			input-processors = <&zip_xy_transform (0)> // 変換なし (Y軸反転を無効化)
-							 , <&zip_xy_scaler 30 100>; // 速度を30/100に設定 (乗数30, 除数100)
+							 , <&zip_xy_scaler 25 100>; // デフォルトの1/4の速度
 							//  , <&zip_temp_layer AML 100000>;
 		};
-		l_mouse_speed_ipad {
+		l_mouse_speed_quarter {
 			layers = <LWR>; // レイヤー8がアクティブな場合
 			input-processors = <&zip_xy_transform (0)> // 変換なし (Y軸反転を無効化)
-							 , <&zip_xy_scaler 30 100>; // 速度を30/100に設定 (乗数30, 除数100)
+							 , <&zip_xy_scaler 25 100>; // デフォルトの1/4の速度
 							//  , <&zip_temp_layer AML 100000>;
 		};
 		l_layer_7 {
 			layers = <WIN>; // レイヤー7がアクティブな場合
-			input-processors = <&zip_keybind_keys_directionM>; // zip_keybind_keys_directionM を使用
-			process-next;
-		};
-		l_layer_7-prevent {
-			layers = <WIN>; // レイヤー7がアクティブな場合
-			input-processors = <&zip_xy_scaler 0 1>; // ジョイスティックの動きをゼロにスケーリング（無効化）
+			input-processors = <&zip_xy_transform (0)>
+							 , <&zip_xy_scaler 50 100>
+							 , <&zip_temp_layer AML 100000>;
 		};
 		l_mouse_speed_cad {
 			layers = <CAD>; // レイヤー6がアクティブな場合
@@ -1418,49 +1415,33 @@
 		};
 		l_layer_5 {
 			layers = <NICL>; // レイヤー5がアクティブな場合
-			input-processors = <&zip_keybind_keys_directionM>; // zip_keybind_keys_directionM を使用
-			process-next;
-		};
-		l_layer_5-prevent {
-			layers = <NICL>; // レイヤー5がアクティブな場合
-			input-processors = <&zip_xy_scaler 0 1>; // ジョイスティックの動きをゼロにスケーリング（無効化）
+			input-processors = <&zip_xy_transform (0)>
+							 , <&zip_xy_scaler 50 100>
+							 , <&zip_temp_layer AML 100000>;
 		};
 		l_layer_4 {
 			layers = <NGNL>; // レイヤー4がアクティブな場合
-			input-processors = <&zip_keybind_keys_directionM>; // zip_keybind_keys_directionM を使用
-			process-next;
-		};
-		l_layer_4-prevent {
-			layers = <NGNL>; // レイヤー4がアクティブな場合
-			input-processors = <&zip_xy_scaler 0 1>; // ジョイスティックの動きをゼロにスケーリング（無効化）
+			input-processors = <&zip_xy_transform (0)>
+							 , <&zip_xy_scaler 50 100>
+							 , <&zip_temp_layer AML 100000>;
 		};
 		l_layer_3 {
 			layers = <LIN>; // レイヤー3がアクティブな場合
 			input-processors = <&zip_xy_transform (0)> // 変換なし (Y軸反転を無効化)
-							 , <&zip_xy_scaler 100 100> // 速度を100/100に設定 (乗数100, 除数100)
+							 , <&zip_xy_scaler 95 100> // 速度を95/100に設定 (乗数95, 除数100)
 							 , <&zip_temp_layer AML 100000>;
-		};
-		l_layer_3-prevent {
-			layers = <LIN>; // レイヤー3がアクティブな場合
-			input-processors = <&zip_xy_scaler 0 1>; // ジョイスティックの動きをゼロにスケーリング（無効化）
 		};
 		l_layer_2 {
 			layers = <NIC>; // レイヤー2がアクティブな場合
-			input-processors = <&zip_keybind_keys_directionM>; // zip_keybind_keys_directionM を使用
-			process-next;
-		};
-		l_layer_2-prevent {
-			layers = <NIC>; // レイヤー2がアクティブな場合
-			input-processors = <&zip_xy_scaler 0 1>; // ジョイスティックの動きをゼロにスケーリング（無効化）
+			input-processors = <&zip_xy_transform (0)>
+							 , <&zip_xy_scaler 50 100>
+							 , <&zip_temp_layer AML 100000>;
 		};
 		l_layer_1 {
 			layers = <NGN>; // レイヤー1がアクティブな場合
-			input-processors = <&zip_keybind_keys_directionM>; // zip_keybind_keys_directionM を使用
-			process-next;
-		};
-		l_layer_1-prevent {
-			layers = <NGN>; // レイヤー1がアクティブな場合
-			input-processors = <&zip_xy_scaler 0 1>; // ジョイスティックの動きをゼロにスケーリング（無効化）
+			input-processors = <&zip_xy_transform (0)>
+							 , <&zip_xy_scaler 50 100>
+							 , <&zip_temp_layer AML 100000>;
 		};
 		l_mouse_speed_full {
 			layers = <QWE>; // レイヤー0（デフォルト）がアクティブな場合
@@ -1647,12 +1628,6 @@
 							, <&zip_xy_scaler 12 100> // スケーリング（12/100）
 							, <&zip_xy_to_scroll_mapper>; // スクロールイベントにマッピング
 		};
-		// r_nic {
-		// 	layers = <NIC>; // レイヤー2がアクティブな場合
-		// 	input-processors = <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>
-		// 					, <&zip_xy_scaler 8 100> // スケーリング（8/100）
-		// 					, <&zip_xy_to_scroll_mapper>; // スクロールイベントにマッピング
-		// };
 		r_nic-prevent {
 			layers = <NIC>; // レイヤー2がアクティブな場合
 			input-processors = <&zip_xy_scaler 0 1>; // ジョイスティックの動きをゼロにスケーリング（無効化）
@@ -1674,10 +1649,11 @@
 &zip_temp_layer {
 	excluded-positions = <
 		22 // RCTRL
-		28 // MB1
+		26 // MB1
+		28 // MB2
 		30 // MB1
-		32 // MB2
-		33 // MB3
+		32 // MB3
+		33 // MB2
 		34 // &mt_s LALT SLASH
 		37 // LCTRL SPACE
 		40 // RSHFT
